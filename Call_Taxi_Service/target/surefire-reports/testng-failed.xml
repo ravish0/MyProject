@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Suite]" verbose="0">
+  <test thread-count="5" name="testng(failed)" verbose="0">
+    <classes>
+      <class name="com.CallTaxiService.cucumber.runner.CucumberRunnerTests">
+        <methods>
+          <include name="runScenario" invocation-numbers="1 2 3 4 5 6 7 8 9 10 11 12 15"/>
+          <include name="tearDownClass"/>
+          <include name="setUpClass"/>
+        </methods>
+      </class> <!-- com.CallTaxiService.cucumber.runner.CucumberRunnerTests -->
+    </classes>
+  </test> <!-- testng(failed) -->
+</suite> <!-- Failed suite [Suite] -->

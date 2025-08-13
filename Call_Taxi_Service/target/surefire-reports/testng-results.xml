@@ -1,0 +1,546 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="20" passed="7" failed="13" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-07-28T08:33:36Z" name="Suite" finished-at="2025-07-28T08:35:45Z" duration-ms="129107">
+    <groups>
+      <group name="cucumber">
+        <method signature="AbstractTestNGCucumberTests.runScenario(io.cucumber.testng.PickleWrapper, io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.CallTaxiService.cucumber.runner.CucumberRunnerTests@45b9a632]" name="runScenario" class="io.cucumber.testng.AbstractTestNGCucumberTests"/>
+      </group> <!-- cucumber -->
+    </groups>
+    <test started-at="2025-07-28T08:33:36Z" name="testng" finished-at="2025-07-28T08:35:45Z" duration-ms="129107">
+      <class name="com.CallTaxiService.cucumber.runner.CucumberRunnerTests">
+        <test-method is-config="true" signature="setUpClass(org.testng.ITestContext)[pri:0, instance:com.CallTaxiService.cucumber.runner.CucumberRunnerTests@45b9a632]" started-at="2025-07-28T08:33:36Z" name="setUpClass" finished-at="2025-07-28T08:33:37Z" duration-ms="1148" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[org.testng.TestRunner@72ea5674]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpClass -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper, io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.CallTaxiService.cucumber.runner.CucumberRunnerTests@45b9a632]" started-at="2025-07-28T08:33:37Z" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-07-28T08:33:46Z" duration-ms="8886" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Enter valid details in booking form and validate the details displayed"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Book a taxi functionality"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper, io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.CallTaxiService.cucumber.runner.CucumberRunnerTests@45b9a632]" started-at="2025-07-28T08:33:46Z" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-07-28T08:33:53Z" duration-ms="6642" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Validate invalid characters in Name field"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Book a taxi functionality"]]>
+              </value>
+            </param>
+          </params>
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[expected [false] but found [true]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: expected [false] but found [true]
+at org.testng.Assert.fail(Assert.java:96)
+at org.testng.Assert.failNotEquals(Assert.java:776)
+at org.testng.Assert.assertFalse(Assert.java:65)
+at org.testng.Assert.assertFalse(Assert.java:75)
+at com.CallTaxiService.cucumber.stepDefinitions.BookingFormTest.Booking_should_not_happen_due_to_invalid(BookingFormTest.java:59)
+at ✽.Booking should not happen due to invalid "Name"(file:///C:/Users/ravis/eclipse-workspace-8/Call_Taxi_Service/src/test/java/com/CallTaxiService/cucumber/features/booking.feature:22)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper, io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.CallTaxiService.cucumber.runner.CucumberRunnerTests@45b9a632]" started-at="2025-07-28T08:33:53Z" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-07-28T08:33:59Z" duration-ms="6473" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Validate invalid characters in Name field"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Book a taxi functionality"]]>
+              </value>
+            </param>
+          </params>
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[expected [false] but found [true]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: expected [false] but found [true]
+at org.testng.Assert.fail(Assert.java:96)
+at org.testng.Assert.failNotEquals(Assert.java:776)
+at org.testng.Assert.assertFalse(Assert.java:65)
+at org.testng.Assert.assertFalse(Assert.java:75)
+at com.CallTaxiService.cucumber.stepDefinitions.BookingFormTest.Booking_should_not_happen_due_to_invalid(BookingFormTest.java:59)
+at ✽.Booking should not happen due to invalid "Name"(file:///C:/Users/ravis/eclipse-workspace-8/Call_Taxi_Service/src/test/java/com/CallTaxiService/cucumber/features/booking.feature:22)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper, io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.CallTaxiService.cucumber.runner.CucumberRunnerTests@45b9a632]" started-at="2025-07-28T08:33:59Z" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-07-28T08:34:06Z" duration-ms="6316" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Validate invalid characters in Name field"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Book a taxi functionality"]]>
+              </value>
+            </param>
+          </params>
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[expected [false] but found [true]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: expected [false] but found [true]
+at org.testng.Assert.fail(Assert.java:96)
+at org.testng.Assert.failNotEquals(Assert.java:776)
+at org.testng.Assert.assertFalse(Assert.java:65)
+at org.testng.Assert.assertFalse(Assert.java:75)
+at com.CallTaxiService.cucumber.stepDefinitions.BookingFormTest.Booking_should_not_happen_due_to_invalid(BookingFormTest.java:59)
+at ✽.Booking should not happen due to invalid "Name"(file:///C:/Users/ravis/eclipse-workspace-8/Call_Taxi_Service/src/test/java/com/CallTaxiService/cucumber/features/booking.feature:22)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper, io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.CallTaxiService.cucumber.runner.CucumberRunnerTests@45b9a632]" started-at="2025-07-28T08:34:06Z" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-07-28T08:34:12Z" duration-ms="6481" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Validate invalid characters in Name field"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Book a taxi functionality"]]>
+              </value>
+            </param>
+          </params>
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[expected [false] but found [true]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: expected [false] but found [true]
+at org.testng.Assert.fail(Assert.java:96)
+at org.testng.Assert.failNotEquals(Assert.java:776)
+at org.testng.Assert.assertFalse(Assert.java:65)
+at org.testng.Assert.assertFalse(Assert.java:75)
+at com.CallTaxiService.cucumber.stepDefinitions.BookingFormTest.Booking_should_not_happen_due_to_invalid(BookingFormTest.java:59)
+at ✽.Booking should not happen due to invalid "Name"(file:///C:/Users/ravis/eclipse-workspace-8/Call_Taxi_Service/src/test/java/com/CallTaxiService/cucumber/features/booking.feature:22)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper, io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.CallTaxiService.cucumber.runner.CucumberRunnerTests@45b9a632]" started-at="2025-07-28T08:34:12Z" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-07-28T08:34:18Z" duration-ms="6237" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Validate invalid email format"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Book a taxi functionality"]]>
+              </value>
+            </param>
+          </params>
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[expected [false] but found [true]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: expected [false] but found [true]
+at org.testng.Assert.fail(Assert.java:96)
+at org.testng.Assert.failNotEquals(Assert.java:776)
+at org.testng.Assert.assertFalse(Assert.java:65)
+at org.testng.Assert.assertFalse(Assert.java:75)
+at com.CallTaxiService.cucumber.stepDefinitions.BookingFormTest.Booking_should_not_happen_due_to_invalid(BookingFormTest.java:59)
+at ✽.Booking should not happen due to invalid "Email"(file:///C:/Users/ravis/eclipse-workspace-8/Call_Taxi_Service/src/test/java/com/CallTaxiService/cucumber/features/booking.feature:38)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper, io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.CallTaxiService.cucumber.runner.CucumberRunnerTests@45b9a632]" started-at="2025-07-28T08:34:18Z" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-07-28T08:34:26Z" duration-ms="7484" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Validate invalid email format"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Book a taxi functionality"]]>
+              </value>
+            </param>
+          </params>
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[expected [false] but found [true]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: expected [false] but found [true]
+at org.testng.Assert.fail(Assert.java:96)
+at org.testng.Assert.failNotEquals(Assert.java:776)
+at org.testng.Assert.assertFalse(Assert.java:65)
+at org.testng.Assert.assertFalse(Assert.java:75)
+at com.CallTaxiService.cucumber.stepDefinitions.BookingFormTest.Booking_should_not_happen_due_to_invalid(BookingFormTest.java:59)
+at ✽.Booking should not happen due to invalid "Email"(file:///C:/Users/ravis/eclipse-workspace-8/Call_Taxi_Service/src/test/java/com/CallTaxiService/cucumber/features/booking.feature:38)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper, io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.CallTaxiService.cucumber.runner.CucumberRunnerTests@45b9a632]" started-at="2025-07-28T08:34:26Z" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-07-28T08:34:32Z" duration-ms="6299" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Validate invalid email format"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Book a taxi functionality"]]>
+              </value>
+            </param>
+          </params>
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[expected [false] but found [true]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: expected [false] but found [true]
+at org.testng.Assert.fail(Assert.java:96)
+at org.testng.Assert.failNotEquals(Assert.java:776)
+at org.testng.Assert.assertFalse(Assert.java:65)
+at org.testng.Assert.assertFalse(Assert.java:75)
+at com.CallTaxiService.cucumber.stepDefinitions.BookingFormTest.Booking_should_not_happen_due_to_invalid(BookingFormTest.java:59)
+at ✽.Booking should not happen due to invalid "Email"(file:///C:/Users/ravis/eclipse-workspace-8/Call_Taxi_Service/src/test/java/com/CallTaxiService/cucumber/features/booking.feature:38)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper, io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.CallTaxiService.cucumber.runner.CucumberRunnerTests@45b9a632]" started-at="2025-07-28T08:34:32Z" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-07-28T08:34:38Z" duration-ms="6287" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Validate invalid email format"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Book a taxi functionality"]]>
+              </value>
+            </param>
+          </params>
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[expected [false] but found [true]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: expected [false] but found [true]
+at org.testng.Assert.fail(Assert.java:96)
+at org.testng.Assert.failNotEquals(Assert.java:776)
+at org.testng.Assert.assertFalse(Assert.java:65)
+at org.testng.Assert.assertFalse(Assert.java:75)
+at com.CallTaxiService.cucumber.stepDefinitions.BookingFormTest.Booking_should_not_happen_due_to_invalid(BookingFormTest.java:59)
+at ✽.Booking should not happen due to invalid "Email"(file:///C:/Users/ravis/eclipse-workspace-8/Call_Taxi_Service/src/test/java/com/CallTaxiService/cucumber/features/booking.feature:38)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper, io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.CallTaxiService.cucumber.runner.CucumberRunnerTests@45b9a632]" started-at="2025-07-28T08:34:38Z" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-07-28T08:34:45Z" duration-ms="6525" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Validate invalid phone number format"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Book a taxi functionality"]]>
+              </value>
+            </param>
+          </params>
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[expected [false] but found [true]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: expected [false] but found [true]
+at org.testng.Assert.fail(Assert.java:96)
+at org.testng.Assert.failNotEquals(Assert.java:776)
+at org.testng.Assert.assertFalse(Assert.java:65)
+at org.testng.Assert.assertFalse(Assert.java:75)
+at com.CallTaxiService.cucumber.stepDefinitions.BookingFormTest.Booking_should_not_happen_due_to_invalid(BookingFormTest.java:59)
+at ✽.Booking should not happen due to invalid "phoneNo"(file:///C:/Users/ravis/eclipse-workspace-8/Call_Taxi_Service/src/test/java/com/CallTaxiService/cucumber/features/booking.feature:54)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper, io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.CallTaxiService.cucumber.runner.CucumberRunnerTests@45b9a632]" started-at="2025-07-28T08:34:45Z" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-07-28T08:34:52Z" duration-ms="7351" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Validate invalid phone number format"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Book a taxi functionality"]]>
+              </value>
+            </param>
+          </params>
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[expected [false] but found [true]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: expected [false] but found [true]
+at org.testng.Assert.fail(Assert.java:96)
+at org.testng.Assert.failNotEquals(Assert.java:776)
+at org.testng.Assert.assertFalse(Assert.java:65)
+at org.testng.Assert.assertFalse(Assert.java:75)
+at com.CallTaxiService.cucumber.stepDefinitions.BookingFormTest.Booking_should_not_happen_due_to_invalid(BookingFormTest.java:59)
+at ✽.Booking should not happen due to invalid "phoneNo"(file:///C:/Users/ravis/eclipse-workspace-8/Call_Taxi_Service/src/test/java/com/CallTaxiService/cucumber/features/booking.feature:54)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper, io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.CallTaxiService.cucumber.runner.CucumberRunnerTests@45b9a632]" started-at="2025-07-28T08:34:52Z" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-07-28T08:34:58Z" duration-ms="6316" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Validate invalid phone number format"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Book a taxi functionality"]]>
+              </value>
+            </param>
+          </params>
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[expected [false] but found [true]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: expected [false] but found [true]
+at org.testng.Assert.fail(Assert.java:96)
+at org.testng.Assert.failNotEquals(Assert.java:776)
+at org.testng.Assert.assertFalse(Assert.java:65)
+at org.testng.Assert.assertFalse(Assert.java:75)
+at com.CallTaxiService.cucumber.stepDefinitions.BookingFormTest.Booking_should_not_happen_due_to_invalid(BookingFormTest.java:59)
+at ✽.Booking should not happen due to invalid "phoneNo"(file:///C:/Users/ravis/eclipse-workspace-8/Call_Taxi_Service/src/test/java/com/CallTaxiService/cucumber/features/booking.feature:54)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper, io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.CallTaxiService.cucumber.runner.CucumberRunnerTests@45b9a632]" started-at="2025-07-28T08:34:58Z" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-07-28T08:35:05Z" duration-ms="6099" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Validate invalid phone number format"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Book a taxi functionality"]]>
+              </value>
+            </param>
+          </params>
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[expected [false] but found [true]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: expected [false] but found [true]
+at org.testng.Assert.fail(Assert.java:96)
+at org.testng.Assert.failNotEquals(Assert.java:776)
+at org.testng.Assert.assertFalse(Assert.java:65)
+at org.testng.Assert.assertFalse(Assert.java:75)
+at com.CallTaxiService.cucumber.stepDefinitions.BookingFormTest.Booking_should_not_happen_due_to_invalid(BookingFormTest.java:59)
+at ✽.Booking should not happen due to invalid "phoneNo"(file:///C:/Users/ravis/eclipse-workspace-8/Call_Taxi_Service/src/test/java/com/CallTaxiService/cucumber/features/booking.feature:54)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper, io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.CallTaxiService.cucumber.runner.CucumberRunnerTests@45b9a632]" started-at="2025-07-28T08:35:05Z" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-07-28T08:35:11Z" duration-ms="5933" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Validate unselected select trip field (Long trip, Local trip)"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Book a taxi functionality"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper, io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.CallTaxiService.cucumber.runner.CucumberRunnerTests@45b9a632]" started-at="2025-07-28T08:35:11Z" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-07-28T08:35:16Z" duration-ms="5719" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Validate unselected Cab type dropdown field (Mini,Micro,Sedan,SUV)"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Book a taxi functionality"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper, io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.CallTaxiService.cucumber.runner.CucumberRunnerTests@45b9a632]" started-at="2025-07-28T08:35:16Z" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-07-28T08:35:22Z" duration-ms="6252" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Validate invalid date entry"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Book a taxi functionality"]]>
+              </value>
+            </param>
+          </params>
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[expected [false] but found [true]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: expected [false] but found [true]
+at org.testng.Assert.fail(Assert.java:96)
+at org.testng.Assert.failNotEquals(Assert.java:776)
+at org.testng.Assert.assertFalse(Assert.java:65)
+at org.testng.Assert.assertFalse(Assert.java:75)
+at com.CallTaxiService.cucumber.stepDefinitions.BookingFormTest.Booking_should_not_happen_due_to_invalid(BookingFormTest.java:59)
+at ✽.Booking should not happen due to invalid "Date"(file:///C:/Users/ravis/eclipse-workspace-8/Call_Taxi_Service/src/test/java/com/CallTaxiService/cucumber/features/booking.feature:87)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper, io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.CallTaxiService.cucumber.runner.CucumberRunnerTests@45b9a632]" started-at="2025-07-28T08:35:22Z" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-07-28T08:35:28Z" duration-ms="5532" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Validate the cab type links"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Service Cab Type links functionality"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper, io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.CallTaxiService.cucumber.runner.CucumberRunnerTests@45b9a632]" started-at="2025-07-28T08:35:28Z" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-07-28T08:35:33Z" duration-ms="5417" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Validate the cab type links"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Service Cab Type links functionality"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper, io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.CallTaxiService.cucumber.runner.CucumberRunnerTests@45b9a632]" started-at="2025-07-28T08:35:33Z" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-07-28T08:35:39Z" duration-ms="5794" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Validate the cab type links"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Service Cab Type links functionality"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper, io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.CallTaxiService.cucumber.runner.CucumberRunnerTests@45b9a632]" started-at="2025-07-28T08:35:39Z" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-07-28T08:35:45Z" duration-ms="5514" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Validate the cab type links"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Service Cab Type links functionality"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:com.CallTaxiService.cucumber.runner.CucumberRunnerTests@45b9a632]" started-at="2025-07-28T08:35:45Z" name="tearDownClass" finished-at="2025-07-28T08:35:45Z" duration-ms="377" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownClass -->
+      </class> <!-- com.CallTaxiService.cucumber.runner.CucumberRunnerTests -->
+    </test> <!-- testng -->
+  </suite> <!-- Suite -->
+</testng-results>

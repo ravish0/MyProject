@@ -1,0 +1,121 @@
+-------------------------------------------------------------------------------
+Test set: TestSuite
+-------------------------------------------------------------------------------
+Tests run: 20, Failures: 13, Errors: 0, Skipped: 0, Time elapsed: 129.6 s <<< FAILURE! -- in TestSuite
+com.CallTaxiService.cucumber.runner.CucumberRunnerTests.runScenario["Validate invalid characters in Name field", "Book a taxi functionality"](2) -- Time elapsed: 6.643 s <<< FAILURE!
+java.lang.AssertionError: expected [false] but found [true]
+	at org.testng.Assert.fail(Assert.java:96)
+	at org.testng.Assert.failNotEquals(Assert.java:776)
+	at org.testng.Assert.assertFalse(Assert.java:65)
+	at org.testng.Assert.assertFalse(Assert.java:75)
+	at com.CallTaxiService.cucumber.stepDefinitions.BookingFormTest.Booking_should_not_happen_due_to_invalid(BookingFormTest.java:59)
+	at ✽.Booking should not happen due to invalid "Name"(file:///C:/Users/ravis/eclipse-workspace-8/Call_Taxi_Service/src/test/java/com/CallTaxiService/cucumber/features/booking.feature:22)
+
+com.CallTaxiService.cucumber.runner.CucumberRunnerTests.runScenario["Validate invalid characters in Name field", "Book a taxi functionality"](3) -- Time elapsed: 6.473 s <<< FAILURE!
+java.lang.AssertionError: expected [false] but found [true]
+	at org.testng.Assert.fail(Assert.java:96)
+	at org.testng.Assert.failNotEquals(Assert.java:776)
+	at org.testng.Assert.assertFalse(Assert.java:65)
+	at org.testng.Assert.assertFalse(Assert.java:75)
+	at com.CallTaxiService.cucumber.stepDefinitions.BookingFormTest.Booking_should_not_happen_due_to_invalid(BookingFormTest.java:59)
+	at ✽.Booking should not happen due to invalid "Name"(file:///C:/Users/ravis/eclipse-workspace-8/Call_Taxi_Service/src/test/java/com/CallTaxiService/cucumber/features/booking.feature:22)
+
+com.CallTaxiService.cucumber.runner.CucumberRunnerTests.runScenario["Validate invalid characters in Name field", "Book a taxi functionality"](4) -- Time elapsed: 6.315 s <<< FAILURE!
+java.lang.AssertionError: expected [false] but found [true]
+	at org.testng.Assert.fail(Assert.java:96)
+	at org.testng.Assert.failNotEquals(Assert.java:776)
+	at org.testng.Assert.assertFalse(Assert.java:65)
+	at org.testng.Assert.assertFalse(Assert.java:75)
+	at com.CallTaxiService.cucumber.stepDefinitions.BookingFormTest.Booking_should_not_happen_due_to_invalid(BookingFormTest.java:59)
+	at ✽.Booking should not happen due to invalid "Name"(file:///C:/Users/ravis/eclipse-workspace-8/Call_Taxi_Service/src/test/java/com/CallTaxiService/cucumber/features/booking.feature:22)
+
+com.CallTaxiService.cucumber.runner.CucumberRunnerTests.runScenario["Validate invalid characters in Name field", "Book a taxi functionality"](5) -- Time elapsed: 6.480 s <<< FAILURE!
+java.lang.AssertionError: expected [false] but found [true]
+	at org.testng.Assert.fail(Assert.java:96)
+	at org.testng.Assert.failNotEquals(Assert.java:776)
+	at org.testng.Assert.assertFalse(Assert.java:65)
+	at org.testng.Assert.assertFalse(Assert.java:75)
+	at com.CallTaxiService.cucumber.stepDefinitions.BookingFormTest.Booking_should_not_happen_due_to_invalid(BookingFormTest.java:59)
+	at ✽.Booking should not happen due to invalid "Name"(file:///C:/Users/ravis/eclipse-workspace-8/Call_Taxi_Service/src/test/java/com/CallTaxiService/cucumber/features/booking.feature:22)
+
+com.CallTaxiService.cucumber.runner.CucumberRunnerTests.runScenario["Validate invalid email format", "Book a taxi functionality"](6) -- Time elapsed: 6.238 s <<< FAILURE!
+java.lang.AssertionError: expected [false] but found [true]
+	at org.testng.Assert.fail(Assert.java:96)
+	at org.testng.Assert.failNotEquals(Assert.java:776)
+	at org.testng.Assert.assertFalse(Assert.java:65)
+	at org.testng.Assert.assertFalse(Assert.java:75)
+	at com.CallTaxiService.cucumber.stepDefinitions.BookingFormTest.Booking_should_not_happen_due_to_invalid(BookingFormTest.java:59)
+	at ✽.Booking should not happen due to invalid "Email"(file:///C:/Users/ravis/eclipse-workspace-8/Call_Taxi_Service/src/test/java/com/CallTaxiService/cucumber/features/booking.feature:38)
+
+com.CallTaxiService.cucumber.runner.CucumberRunnerTests.runScenario["Validate invalid email format", "Book a taxi functionality"](7) -- Time elapsed: 7.485 s <<< FAILURE!
+java.lang.AssertionError: expected [false] but found [true]
+	at org.testng.Assert.fail(Assert.java:96)
+	at org.testng.Assert.failNotEquals(Assert.java:776)
+	at org.testng.Assert.assertFalse(Assert.java:65)
+	at org.testng.Assert.assertFalse(Assert.java:75)
+	at com.CallTaxiService.cucumber.stepDefinitions.BookingFormTest.Booking_should_not_happen_due_to_invalid(BookingFormTest.java:59)
+	at ✽.Booking should not happen due to invalid "Email"(file:///C:/Users/ravis/eclipse-workspace-8/Call_Taxi_Service/src/test/java/com/CallTaxiService/cucumber/features/booking.feature:38)
+
+com.CallTaxiService.cucumber.runner.CucumberRunnerTests.runScenario["Validate invalid email format", "Book a taxi functionality"](8) -- Time elapsed: 6.298 s <<< FAILURE!
+java.lang.AssertionError: expected [false] but found [true]
+	at org.testng.Assert.fail(Assert.java:96)
+	at org.testng.Assert.failNotEquals(Assert.java:776)
+	at org.testng.Assert.assertFalse(Assert.java:65)
+	at org.testng.Assert.assertFalse(Assert.java:75)
+	at com.CallTaxiService.cucumber.stepDefinitions.BookingFormTest.Booking_should_not_happen_due_to_invalid(BookingFormTest.java:59)
+	at ✽.Booking should not happen due to invalid "Email"(file:///C:/Users/ravis/eclipse-workspace-8/Call_Taxi_Service/src/test/java/com/CallTaxiService/cucumber/features/booking.feature:38)
+
+com.CallTaxiService.cucumber.runner.CucumberRunnerTests.runScenario["Validate invalid email format", "Book a taxi functionality"](9) -- Time elapsed: 6.288 s <<< FAILURE!
+java.lang.AssertionError: expected [false] but found [true]
+	at org.testng.Assert.fail(Assert.java:96)
+	at org.testng.Assert.failNotEquals(Assert.java:776)
+	at org.testng.Assert.assertFalse(Assert.java:65)
+	at org.testng.Assert.assertFalse(Assert.java:75)
+	at com.CallTaxiService.cucumber.stepDefinitions.BookingFormTest.Booking_should_not_happen_due_to_invalid(BookingFormTest.java:59)
+	at ✽.Booking should not happen due to invalid "Email"(file:///C:/Users/ravis/eclipse-workspace-8/Call_Taxi_Service/src/test/java/com/CallTaxiService/cucumber/features/booking.feature:38)
+
+com.CallTaxiService.cucumber.runner.CucumberRunnerTests.runScenario["Validate invalid phone number format", "Book a taxi functionality"](10) -- Time elapsed: 6.524 s <<< FAILURE!
+java.lang.AssertionError: expected [false] but found [true]
+	at org.testng.Assert.fail(Assert.java:96)
+	at org.testng.Assert.failNotEquals(Assert.java:776)
+	at org.testng.Assert.assertFalse(Assert.java:65)
+	at org.testng.Assert.assertFalse(Assert.java:75)
+	at com.CallTaxiService.cucumber.stepDefinitions.BookingFormTest.Booking_should_not_happen_due_to_invalid(BookingFormTest.java:59)
+	at ✽.Booking should not happen due to invalid "phoneNo"(file:///C:/Users/ravis/eclipse-workspace-8/Call_Taxi_Service/src/test/java/com/CallTaxiService/cucumber/features/booking.feature:54)
+
+com.CallTaxiService.cucumber.runner.CucumberRunnerTests.runScenario["Validate invalid phone number format", "Book a taxi functionality"](11) -- Time elapsed: 7.351 s <<< FAILURE!
+java.lang.AssertionError: expected [false] but found [true]
+	at org.testng.Assert.fail(Assert.java:96)
+	at org.testng.Assert.failNotEquals(Assert.java:776)
+	at org.testng.Assert.assertFalse(Assert.java:65)
+	at org.testng.Assert.assertFalse(Assert.java:75)
+	at com.CallTaxiService.cucumber.stepDefinitions.BookingFormTest.Booking_should_not_happen_due_to_invalid(BookingFormTest.java:59)
+	at ✽.Booking should not happen due to invalid "phoneNo"(file:///C:/Users/ravis/eclipse-workspace-8/Call_Taxi_Service/src/test/java/com/CallTaxiService/cucumber/features/booking.feature:54)
+
+com.CallTaxiService.cucumber.runner.CucumberRunnerTests.runScenario["Validate invalid phone number format", "Book a taxi functionality"](12) -- Time elapsed: 6.316 s <<< FAILURE!
+java.lang.AssertionError: expected [false] but found [true]
+	at org.testng.Assert.fail(Assert.java:96)
+	at org.testng.Assert.failNotEquals(Assert.java:776)
+	at org.testng.Assert.assertFalse(Assert.java:65)
+	at org.testng.Assert.assertFalse(Assert.java:75)
+	at com.CallTaxiService.cucumber.stepDefinitions.BookingFormTest.Booking_should_not_happen_due_to_invalid(BookingFormTest.java:59)
+	at ✽.Booking should not happen due to invalid "phoneNo"(file:///C:/Users/ravis/eclipse-workspace-8/Call_Taxi_Service/src/test/java/com/CallTaxiService/cucumber/features/booking.feature:54)
+
+com.CallTaxiService.cucumber.runner.CucumberRunnerTests.runScenario["Validate invalid phone number format", "Book a taxi functionality"](13) -- Time elapsed: 6.099 s <<< FAILURE!
+java.lang.AssertionError: expected [false] but found [true]
+	at org.testng.Assert.fail(Assert.java:96)
+	at org.testng.Assert.failNotEquals(Assert.java:776)
+	at org.testng.Assert.assertFalse(Assert.java:65)
+	at org.testng.Assert.assertFalse(Assert.java:75)
+	at com.CallTaxiService.cucumber.stepDefinitions.BookingFormTest.Booking_should_not_happen_due_to_invalid(BookingFormTest.java:59)
+	at ✽.Booking should not happen due to invalid "phoneNo"(file:///C:/Users/ravis/eclipse-workspace-8/Call_Taxi_Service/src/test/java/com/CallTaxiService/cucumber/features/booking.feature:54)
+
+com.CallTaxiService.cucumber.runner.CucumberRunnerTests.runScenario["Validate invalid date entry", "Book a taxi functionality"](16) -- Time elapsed: 6.252 s <<< FAILURE!
+java.lang.AssertionError: expected [false] but found [true]
+	at org.testng.Assert.fail(Assert.java:96)
+	at org.testng.Assert.failNotEquals(Assert.java:776)
+	at org.testng.Assert.assertFalse(Assert.java:65)
+	at org.testng.Assert.assertFalse(Assert.java:75)
+	at com.CallTaxiService.cucumber.stepDefinitions.BookingFormTest.Booking_should_not_happen_due_to_invalid(BookingFormTest.java:59)
+	at ✽.Booking should not happen due to invalid "Date"(file:///C:/Users/ravis/eclipse-workspace-8/Call_Taxi_Service/src/test/java/com/CallTaxiService/cucumber/features/booking.feature:87)
+

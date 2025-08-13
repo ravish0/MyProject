@@ -1,0 +1,40 @@
+[INFO ] 2025-07-28 14:03:44.084 [main] BookingFormPage - Booking link launched
+[INFO ] 2025-07-28 14:03:45.671 [main] BookingFormPage - Booking confirmed
+[INFO ] 2025-07-28 14:03:51.619 [main] BookingFormPage - Booking link launched
+[ERROR] 2025-07-28 14:03:52.440 [main] BookingFormPage - No error message for invalid Name entry!
+[INFO ] 2025-07-28 14:03:58.151 [main] BookingFormPage - Booking link launched
+[ERROR] 2025-07-28 14:03:58.885 [main] BookingFormPage - No error message for invalid Name entry!
+[INFO ] 2025-07-28 14:04:04.375 [main] BookingFormPage - Booking link launched
+[ERROR] 2025-07-28 14:04:05.194 [main] BookingFormPage - No error message for invalid Name entry!
+[INFO ] 2025-07-28 14:04:10.837 [main] BookingFormPage - Booking link launched
+[ERROR] 2025-07-28 14:04:11.665 [main] BookingFormPage - No error message for invalid Name entry!
+[INFO ] 2025-07-28 14:04:17.050 [main] BookingFormPage - Booking link launched
+[ERROR] 2025-07-28 14:04:17.865 [main] BookingFormPage - No error message for invalid Email entry!
+[INFO ] 2025-07-28 14:04:24.640 [main] BookingFormPage - Booking link launched
+[ERROR] 2025-07-28 14:04:25.376 [main] BookingFormPage - No error message for invalid Email entry!
+[INFO ] 2025-07-28 14:04:30.995 [main] BookingFormPage - Booking link launched
+[ERROR] 2025-07-28 14:04:31.699 [main] BookingFormPage - No error message for invalid Email entry!
+[INFO ] 2025-07-28 14:04:37.257 [main] BookingFormPage - Booking link launched
+[ERROR] 2025-07-28 14:04:37.992 [main] BookingFormPage - No error message for invalid Email entry!
+[INFO ] 2025-07-28 14:04:43.580 [main] BookingFormPage - Booking link launched
+[ERROR] 2025-07-28 14:04:44.343 [main] BookingFormPage - No error message for invalid phoneNo entry!
+[INFO ] 2025-07-28 14:04:51.171 [main] BookingFormPage - Booking link launched
+[ERROR] 2025-07-28 14:04:51.859 [main] BookingFormPage - No error message for invalid phoneNo entry!
+[INFO ] 2025-07-28 14:04:57.387 [main] BookingFormPage - Booking link launched
+[ERROR] 2025-07-28 14:04:58.199 [main] BookingFormPage - No error message for invalid phoneNo entry!
+[INFO ] 2025-07-28 14:05:03.516 [main] BookingFormPage - Booking link launched
+[ERROR] 2025-07-28 14:05:04.291 [main] BookingFormPage - No error message for invalid phoneNo entry!
+[INFO ] 2025-07-28 14:05:09.702 [main] BookingFormPage - Booking link launched
+[INFO ] 2025-07-28 14:05:10.307 [main] BookingFormPage - Error message is displayed for unselected trip!
+[INFO ] 2025-07-28 14:05:15.414 [main] BookingFormPage - Booking link launched
+[INFO ] 2025-07-28 14:05:15.941 [main] BookingFormPage - Error message is displayed for unselected cabtype!
+[INFO ] 2025-07-28 14:05:21.450 [main] BookingFormPage - Booking link launched
+[ERROR] 2025-07-28 14:05:22.274 [main] BookingFormPage - No error message for invalid Date entry!
+[INFO ] 2025-07-28 14:05:27.539 [main] Hooks - Services link launched
+[INFO ] 2025-07-28 14:05:27.694 [main] Hooks - Mini details displayed
+[INFO ] 2025-07-28 14:05:32.958 [main] Hooks - Services link launched
+[INFO ] 2025-07-28 14:05:33.086 [main] Hooks - Micro details displayed
+[INFO ] 2025-07-28 14:05:38.682 [main] Hooks - Services link launched
+[INFO ] 2025-07-28 14:05:38.897 [main] Hooks - Sedan details displayed
+[INFO ] 2025-07-28 14:05:44.213 [main] Hooks - Services link launched
+[INFO ] 2025-07-28 14:05:44.430 [main] Hooks - Suv details displayed

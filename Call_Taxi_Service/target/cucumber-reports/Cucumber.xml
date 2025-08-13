@@ -1,0 +1,332 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Cucumber" time="128.598" tests="20" skipped="0" failures="13" errors="0">
+<testcase classname="Book a taxi functionality" name="Enter valid details in booking form and validate the details displayed" time="8.743">
+<system-out><![CDATA[
+Given Navigate to url by launching the browser..............................passed
+When Click on Booking.......................................................passed
+And Fill all the fields with valid details from "ValidData" sheet...........passed
+And Click on Book Now.......................................................passed
+Then Success message with booking details in tabular format should appear...passed
+]]></system-out>
+</testcase>
+<testcase classname="Book a taxi functionality" name="Validate invalid characters in Name field - Example #1.1" time="6.629">
+<failure type="java.lang.AssertionError" message="expected [false] but found [true]">
+<![CDATA[java.lang.AssertionError: expected [false] but found [true]
+	at org.testng.Assert.fail(Assert.java:96)
+	at org.testng.Assert.failNotEquals(Assert.java:776)
+	at org.testng.Assert.assertFalse(Assert.java:65)
+	at org.testng.Assert.assertFalse(Assert.java:75)
+	at com.CallTaxiService.cucumber.stepDefinitions.BookingFormTest.Booking_should_not_happen_due_to_invalid(BookingFormTest.java:59)
+	at ✽.Booking should not happen due to invalid "Name"(file:///C:/Users/ravis/eclipse-workspace-8/Call_Taxi_Service/src/test/java/com/CallTaxiService/cucumber/features/booking.feature:22)
+]]>
+</failure>
+<system-out><![CDATA[
+Given Navigate to url by launching the browser..............................passed
+When Click on Booking.......................................................passed
+And Enter invalid data in "name" field like "&%*@"..........................passed
+And Fill remaining details..................................................passed
+And Click on Book Now.......................................................passed
+Then Booking should not happen due to invalid "Name"........................failed
+]]></system-out>
+</testcase>
+<testcase classname="Book a taxi functionality" name="Validate invalid characters in Name field - Example #1.2" time="6.468">
+<failure type="java.lang.AssertionError" message="expected [false] but found [true]">
+<![CDATA[java.lang.AssertionError: expected [false] but found [true]
+	at org.testng.Assert.fail(Assert.java:96)
+	at org.testng.Assert.failNotEquals(Assert.java:776)
+	at org.testng.Assert.assertFalse(Assert.java:65)
+	at org.testng.Assert.assertFalse(Assert.java:75)
+	at com.CallTaxiService.cucumber.stepDefinitions.BookingFormTest.Booking_should_not_happen_due_to_invalid(BookingFormTest.java:59)
+	at ✽.Booking should not happen due to invalid "Name"(file:///C:/Users/ravis/eclipse-workspace-8/Call_Taxi_Service/src/test/java/com/CallTaxiService/cucumber/features/booking.feature:22)
+]]>
+</failure>
+<system-out><![CDATA[
+Given Navigate to url by launching the browser..............................passed
+When Click on Booking.......................................................passed
+And Enter invalid data in "name" field like "1234"..........................passed
+And Fill remaining details..................................................passed
+And Click on Book Now.......................................................passed
+Then Booking should not happen due to invalid "Name"........................failed
+]]></system-out>
+</testcase>
+<testcase classname="Book a taxi functionality" name="Validate invalid characters in Name field - Example #1.3" time="6.309">
+<failure type="java.lang.AssertionError" message="expected [false] but found [true]">
+<![CDATA[java.lang.AssertionError: expected [false] but found [true]
+	at org.testng.Assert.fail(Assert.java:96)
+	at org.testng.Assert.failNotEquals(Assert.java:776)
+	at org.testng.Assert.assertFalse(Assert.java:65)
+	at org.testng.Assert.assertFalse(Assert.java:75)
+	at com.CallTaxiService.cucumber.stepDefinitions.BookingFormTest.Booking_should_not_happen_due_to_invalid(BookingFormTest.java:59)
+	at ✽.Booking should not happen due to invalid "Name"(file:///C:/Users/ravis/eclipse-workspace-8/Call_Taxi_Service/src/test/java/com/CallTaxiService/cucumber/features/booking.feature:22)
+]]>
+</failure>
+<system-out><![CDATA[
+Given Navigate to url by launching the browser..............................passed
+When Click on Booking.......................................................passed
+And Enter invalid data in "name" field like "abc#!&"........................passed
+And Fill remaining details..................................................passed
+And Click on Book Now.......................................................passed
+Then Booking should not happen due to invalid "Name"........................failed
+]]></system-out>
+</testcase>
+<testcase classname="Book a taxi functionality" name="Validate invalid characters in Name field - Example #1.4" time="6.477">
+<failure type="java.lang.AssertionError" message="expected [false] but found [true]">
+<![CDATA[java.lang.AssertionError: expected [false] but found [true]
+	at org.testng.Assert.fail(Assert.java:96)
+	at org.testng.Assert.failNotEquals(Assert.java:776)
+	at org.testng.Assert.assertFalse(Assert.java:65)
+	at org.testng.Assert.assertFalse(Assert.java:75)
+	at com.CallTaxiService.cucumber.stepDefinitions.BookingFormTest.Booking_should_not_happen_due_to_invalid(BookingFormTest.java:59)
+	at ✽.Booking should not happen due to invalid "Name"(file:///C:/Users/ravis/eclipse-workspace-8/Call_Taxi_Service/src/test/java/com/CallTaxiService/cucumber/features/booking.feature:22)
+]]>
+</failure>
+<system-out><![CDATA[
+Given Navigate to url by launching the browser..............................passed
+When Click on Booking.......................................................passed
+And Enter invalid data in "name" field like "abc123"........................passed
+And Fill remaining details..................................................passed
+And Click on Book Now.......................................................passed
+Then Booking should not happen due to invalid "Name"........................failed
+]]></system-out>
+</testcase>
+<testcase classname="Book a taxi functionality" name="Validate invalid email format - Example #1.1" time="6.233">
+<failure type="java.lang.AssertionError" message="expected [false] but found [true]">
+<![CDATA[java.lang.AssertionError: expected [false] but found [true]
+	at org.testng.Assert.fail(Assert.java:96)
+	at org.testng.Assert.failNotEquals(Assert.java:776)
+	at org.testng.Assert.assertFalse(Assert.java:65)
+	at org.testng.Assert.assertFalse(Assert.java:75)
+	at com.CallTaxiService.cucumber.stepDefinitions.BookingFormTest.Booking_should_not_happen_due_to_invalid(BookingFormTest.java:59)
+	at ✽.Booking should not happen due to invalid "Email"(file:///C:/Users/ravis/eclipse-workspace-8/Call_Taxi_Service/src/test/java/com/CallTaxiService/cucumber/features/booking.feature:38)
+]]>
+</failure>
+<system-out><![CDATA[
+Given Navigate to url by launching the browser..............................passed
+When Click on Booking.......................................................passed
+And Enter invalid data in "email" field like "abc123".......................passed
+And Fill remaining details..................................................passed
+And Click on Book Now.......................................................passed
+Then Booking should not happen due to invalid "Email".......................failed
+]]></system-out>
+</testcase>
+<testcase classname="Book a taxi functionality" name="Validate invalid email format - Example #1.2" time="7.481">
+<failure type="java.lang.AssertionError" message="expected [false] but found [true]">
+<![CDATA[java.lang.AssertionError: expected [false] but found [true]
+	at org.testng.Assert.fail(Assert.java:96)
+	at org.testng.Assert.failNotEquals(Assert.java:776)
+	at org.testng.Assert.assertFalse(Assert.java:65)
+	at org.testng.Assert.assertFalse(Assert.java:75)
+	at com.CallTaxiService.cucumber.stepDefinitions.BookingFormTest.Booking_should_not_happen_due_to_invalid(BookingFormTest.java:59)
+	at ✽.Booking should not happen due to invalid "Email"(file:///C:/Users/ravis/eclipse-workspace-8/Call_Taxi_Service/src/test/java/com/CallTaxiService/cucumber/features/booking.feature:38)
+]]>
+</failure>
+<system-out><![CDATA[
+Given Navigate to url by launching the browser..............................passed
+When Click on Booking.......................................................passed
+And Enter invalid data in "email" field like "123&*^".......................passed
+And Fill remaining details..................................................passed
+And Click on Book Now.......................................................passed
+Then Booking should not happen due to invalid "Email".......................failed
+]]></system-out>
+</testcase>
+<testcase classname="Book a taxi functionality" name="Validate invalid email format - Example #1.3" time="6.294">
+<failure type="java.lang.AssertionError" message="expected [false] but found [true]">
+<![CDATA[java.lang.AssertionError: expected [false] but found [true]
+	at org.testng.Assert.fail(Assert.java:96)
+	at org.testng.Assert.failNotEquals(Assert.java:776)
+	at org.testng.Assert.assertFalse(Assert.java:65)
+	at org.testng.Assert.assertFalse(Assert.java:75)
+	at com.CallTaxiService.cucumber.stepDefinitions.BookingFormTest.Booking_should_not_happen_due_to_invalid(BookingFormTest.java:59)
+	at ✽.Booking should not happen due to invalid "Email"(file:///C:/Users/ravis/eclipse-workspace-8/Call_Taxi_Service/src/test/java/com/CallTaxiService/cucumber/features/booking.feature:38)
+]]>
+</failure>
+<system-out><![CDATA[
+Given Navigate to url by launching the browser..............................passed
+When Click on Booking.......................................................passed
+And Enter invalid data in "email" field like "abc123@"......................passed
+And Fill remaining details..................................................passed
+And Click on Book Now.......................................................passed
+Then Booking should not happen due to invalid "Email".......................failed
+]]></system-out>
+</testcase>
+<testcase classname="Book a taxi functionality" name="Validate invalid email format - Example #1.4" time="6.284">
+<failure type="java.lang.AssertionError" message="expected [false] but found [true]">
+<![CDATA[java.lang.AssertionError: expected [false] but found [true]
+	at org.testng.Assert.fail(Assert.java:96)
+	at org.testng.Assert.failNotEquals(Assert.java:776)
+	at org.testng.Assert.assertFalse(Assert.java:65)
+	at org.testng.Assert.assertFalse(Assert.java:75)
+	at com.CallTaxiService.cucumber.stepDefinitions.BookingFormTest.Booking_should_not_happen_due_to_invalid(BookingFormTest.java:59)
+	at ✽.Booking should not happen due to invalid "Email"(file:///C:/Users/ravis/eclipse-workspace-8/Call_Taxi_Service/src/test/java/com/CallTaxiService/cucumber/features/booking.feature:38)
+]]>
+</failure>
+<system-out><![CDATA[
+Given Navigate to url by launching the browser..............................passed
+When Click on Booking.......................................................passed
+And Enter invalid data in "email" field like "abc123@gmail".................passed
+And Fill remaining details..................................................passed
+And Click on Book Now.......................................................passed
+Then Booking should not happen due to invalid "Email".......................failed
+]]></system-out>
+</testcase>
+<testcase classname="Book a taxi functionality" name="Validate invalid phone number format - Example #1.1" time="6.521">
+<failure type="java.lang.AssertionError" message="expected [false] but found [true]">
+<![CDATA[java.lang.AssertionError: expected [false] but found [true]
+	at org.testng.Assert.fail(Assert.java:96)
+	at org.testng.Assert.failNotEquals(Assert.java:776)
+	at org.testng.Assert.assertFalse(Assert.java:65)
+	at org.testng.Assert.assertFalse(Assert.java:75)
+	at com.CallTaxiService.cucumber.stepDefinitions.BookingFormTest.Booking_should_not_happen_due_to_invalid(BookingFormTest.java:59)
+	at ✽.Booking should not happen due to invalid "phoneNo"(file:///C:/Users/ravis/eclipse-workspace-8/Call_Taxi_Service/src/test/java/com/CallTaxiService/cucumber/features/booking.feature:54)
+]]>
+</failure>
+<system-out><![CDATA[
+Given Navigate to url by launching the browser..............................passed
+When Click on Booking.......................................................passed
+And Enter invalid data in "phoneNo" field like "&%*@".......................passed
+And Fill remaining details..................................................passed
+And Click on Book Now.......................................................passed
+Then Booking should not happen due to invalid "phoneNo".....................failed
+]]></system-out>
+</testcase>
+<testcase classname="Book a taxi functionality" name="Validate invalid phone number format - Example #1.2" time="7.347">
+<failure type="java.lang.AssertionError" message="expected [false] but found [true]">
+<![CDATA[java.lang.AssertionError: expected [false] but found [true]
+	at org.testng.Assert.fail(Assert.java:96)
+	at org.testng.Assert.failNotEquals(Assert.java:776)
+	at org.testng.Assert.assertFalse(Assert.java:65)
+	at org.testng.Assert.assertFalse(Assert.java:75)
+	at com.CallTaxiService.cucumber.stepDefinitions.BookingFormTest.Booking_should_not_happen_due_to_invalid(BookingFormTest.java:59)
+	at ✽.Booking should not happen due to invalid "phoneNo"(file:///C:/Users/ravis/eclipse-workspace-8/Call_Taxi_Service/src/test/java/com/CallTaxiService/cucumber/features/booking.feature:54)
+]]>
+</failure>
+<system-out><![CDATA[
+Given Navigate to url by launching the browser..............................passed
+When Click on Booking.......................................................passed
+And Enter invalid data in "phoneNo" field like "abc"........................passed
+And Fill remaining details..................................................passed
+And Click on Book Now.......................................................passed
+Then Booking should not happen due to invalid "phoneNo".....................failed
+]]></system-out>
+</testcase>
+<testcase classname="Book a taxi functionality" name="Validate invalid phone number format - Example #1.3" time="6.312">
+<failure type="java.lang.AssertionError" message="expected [false] but found [true]">
+<![CDATA[java.lang.AssertionError: expected [false] but found [true]
+	at org.testng.Assert.fail(Assert.java:96)
+	at org.testng.Assert.failNotEquals(Assert.java:776)
+	at org.testng.Assert.assertFalse(Assert.java:65)
+	at org.testng.Assert.assertFalse(Assert.java:75)
+	at com.CallTaxiService.cucumber.stepDefinitions.BookingFormTest.Booking_should_not_happen_due_to_invalid(BookingFormTest.java:59)
+	at ✽.Booking should not happen due to invalid "phoneNo"(file:///C:/Users/ravis/eclipse-workspace-8/Call_Taxi_Service/src/test/java/com/CallTaxiService/cucumber/features/booking.feature:54)
+]]>
+</failure>
+<system-out><![CDATA[
+Given Navigate to url by launching the browser..............................passed
+When Click on Booking.......................................................passed
+And Enter invalid data in "phoneNo" field like "123456789"..................passed
+And Fill remaining details..................................................passed
+And Click on Book Now.......................................................passed
+Then Booking should not happen due to invalid "phoneNo".....................failed
+]]></system-out>
+</testcase>
+<testcase classname="Book a taxi functionality" name="Validate invalid phone number format - Example #1.4" time="6.097">
+<failure type="java.lang.AssertionError" message="expected [false] but found [true]">
+<![CDATA[java.lang.AssertionError: expected [false] but found [true]
+	at org.testng.Assert.fail(Assert.java:96)
+	at org.testng.Assert.failNotEquals(Assert.java:776)
+	at org.testng.Assert.assertFalse(Assert.java:65)
+	at org.testng.Assert.assertFalse(Assert.java:75)
+	at com.CallTaxiService.cucumber.stepDefinitions.BookingFormTest.Booking_should_not_happen_due_to_invalid(BookingFormTest.java:59)
+	at ✽.Booking should not happen due to invalid "phoneNo"(file:///C:/Users/ravis/eclipse-workspace-8/Call_Taxi_Service/src/test/java/com/CallTaxiService/cucumber/features/booking.feature:54)
+]]>
+</failure>
+<system-out><![CDATA[
+Given Navigate to url by launching the browser..............................passed
+When Click on Booking.......................................................passed
+And Enter invalid data in "phoneNo" field like "12345678921"................passed
+And Fill remaining details..................................................passed
+And Click on Book Now.......................................................passed
+Then Booking should not happen due to invalid "phoneNo".....................failed
+]]></system-out>
+</testcase>
+<testcase classname="Book a taxi functionality" name="Validate unselected select trip field (Long trip, Local trip)" time="5.93">
+<system-out><![CDATA[
+Given Navigate to url by launching the browser..............................passed
+When Click on Booking.......................................................passed
+And Do not select any option in select trip field...........................passed
+And Fill remaining details..................................................passed
+And Click on Book Now.......................................................passed
+Then Error message should appear for unselected "trip"......................passed
+]]></system-out>
+</testcase>
+<testcase classname="Book a taxi functionality" name="Validate unselected Cab type dropdown field (Mini,Micro,Sedan,SUV)" time="5.716">
+<system-out><![CDATA[
+Given Navigate to url by launching the browser..............................passed
+When Click on Booking.......................................................passed
+And Leave cab type unselected...............................................passed
+And Fill remaining details..................................................passed
+And Click on Book Now.......................................................passed
+Then Error message should appear for unselected "cabtype"...................passed
+]]></system-out>
+</testcase>
+<testcase classname="Book a taxi functionality" name="Validate invalid date entry" time="6.249">
+<failure type="java.lang.AssertionError" message="expected [false] but found [true]">
+<![CDATA[java.lang.AssertionError: expected [false] but found [true]
+	at org.testng.Assert.fail(Assert.java:96)
+	at org.testng.Assert.failNotEquals(Assert.java:776)
+	at org.testng.Assert.assertFalse(Assert.java:65)
+	at org.testng.Assert.assertFalse(Assert.java:75)
+	at com.CallTaxiService.cucumber.stepDefinitions.BookingFormTest.Booking_should_not_happen_due_to_invalid(BookingFormTest.java:59)
+	at ✽.Booking should not happen due to invalid "Date"(file:///C:/Users/ravis/eclipse-workspace-8/Call_Taxi_Service/src/test/java/com/CallTaxiService/cucumber/features/booking.feature:87)
+]]>
+</failure>
+<system-out><![CDATA[
+Given Navigate to url by launching the browser..............................passed
+When Click on Booking.......................................................passed
+And Select invalid date from "DateData" sheet...............................passed
+And Fill remaining details..................................................passed
+And Click on Book Now.......................................................passed
+Then Booking should not happen due to invalid "Date"........................failed
+]]></system-out>
+</testcase>
+<testcase classname="Service Cab Type links functionality" name="Validate the cab type links - Example #1.1" time="5.528">
+<system-out><![CDATA[
+Given Navigate to the url by launching the browser..........................passed
+When Click on Services......................................................passed
+And Verify the presence of "Mini" link......................................passed
+And Verify the "Mini" label.................................................passed
+And Click on "Mini" cab type link...........................................passed
+Then Verify the details displayed for "Mini"................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Service Cab Type links functionality" name="Validate the cab type links - Example #1.2" time="5.414">
+<system-out><![CDATA[
+Given Navigate to the url by launching the browser..........................passed
+When Click on Services......................................................passed
+And Verify the presence of "Micro" link.....................................passed
+And Verify the "Micro" label................................................passed
+And Click on "Micro" cab type link..........................................passed
+Then Verify the details displayed for "Micro"...............................passed
+]]></system-out>
+</testcase>
+<testcase classname="Service Cab Type links functionality" name="Validate the cab type links - Example #1.3" time="5.791">
+<system-out><![CDATA[
+Given Navigate to the url by launching the browser..........................passed
+When Click on Services......................................................passed
+And Verify the presence of "Sedan" link.....................................passed
+And Verify the "Sedan" label................................................passed
+And Click on "Sedan" cab type link..........................................passed
+Then Verify the details displayed for "Sedan"...............................passed
+]]></system-out>
+</testcase>
+<testcase classname="Service Cab Type links functionality" name="Validate the cab type links - Example #1.4" time="5.511">
+<system-out><![CDATA[
+Given Navigate to the url by launching the browser..........................passed
+When Click on Services......................................................passed
+And Verify the presence of "Suv" link.......................................passed
+And Verify the "Suv" label..................................................passed
+And Click on "Suv" cab type link............................................passed
+Then Verify the details displayed for "Suv".................................passed
+]]></system-out>
+</testcase>
+</testsuite>
